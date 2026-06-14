@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>rezkixii — Creative Strategist & Digital Growth</title>
+  <meta name="description" content="Video konten, strategi social media, visual desain & digital ads untuk UMKM dan coffee shop yang siap bertumbuh." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#top" class="brand">
+      <span class="brand-name"><span data-bind="brand_name">rezki</span><span class="accent" data-bind="brand_accent">xii</span></span>
+      <span class="brand-tagline" data-bind="brand_tagline">creative strategist</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#layanan">Layanan</a>
+      <a href="#paket">Paket</a>
+      <a href="#karya">Video Karya</a>
+      <a href="#proses">Proses</a>
+      <a href="#portofolio">Testimoni</a>
+      <a href="#faq">FAQ</a>
+      <a href="#" class="nav-cta" data-open-wa>
+        <span data-bind="nav_cta_icon">💬</span>
+        <span data-bind="nav_cta_text">Coba Gratis 2 Minggu</span>
+      </a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu">☰</button>
+  </nav>
+
+  <!-- HERO SLIDER -->
+  <header class="hero" id="top">
+    <div class="hero-slider" id="heroSlider">
+      <div class="hero-slides-track" id="heroSlidesTrack"></div>
+      <div class="hero-controls container">
+        <button class="hero-arrow" id="heroPrev" aria-label="Slide sebelumnya">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="hero-dots" id="heroDots"></div>
+        <button class="hero-arrow" id="heroNext" aria-label="Slide berikutnya">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track" id="marqueeTrack"></div>
+  </div>
+
+  <!-- PAIN POINTS -->
+  <section id="masalah">
+    <div class="container">
+      <div class="reveal" style="max-width:760px">
+        <span class="eyebrow" data-bind="pain_eyebrow">PAIN POINT</span>
+        <h2 class="section-title">
+          <span data-bind="pain_title_pre">Kontenmu rajin tapi </span><span class="hl" data-bind="pain_title_highlight">sepi?</span><span data-bind="pain_title_post"> Bukan kamu doang.</span>
+        </h2>
+        <p class="section-lead" data-bind="pain_subtitle">Banyak owner UMKM ngerasa hal yang sama. Masalahnya bukan rajin atau nggak — tapi strategi.</p>
+      </div>
+      <div class="pain-grid reveal" id="painGrid"></div>
+    </div>
+  </section>
+
+  <!-- SOLUTIONS / SERVICES -->
+  <section id="layanan" class="bleed-pink">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-bind="solution_eyebrow">SOLUSI KAMI</span>
+        <h2 class="section-title">
+          <span data-bind="solution_title_pre">Satu Tim, </span><span class="hl" data-bind="solution_title_highlight">Semua Kebutuhan</span><span data-bind="solution_title_post"> Digital-mu</span>
+        </h2>
+        <p class="section-lead" data-bind="solution_subtitle">Bukan sekadar buat konten. Kami bangun ekosistem digital yang kerja untuk bisnismu 24/7.</p>
+      </div>
+      <div class="solutions-grid reveal" id="solutionsGrid"></div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="paket">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-bind="pricing_eyebrow">HARGA & PAKET</span>
+        <h2 class="section-title">
+          <span data-bind="pricing_title_pre">Pilih Cara Bisnismu </span><span class="hl" data-bind="pricing_title_highlight">Bertumbuh</span><span data-bind="pricing_title_post"></span>
+        </h2>
+        <p class="section-lead" data-bind="pricing_subtitle">Mulai gratis, scale sesuka hati. Tanpa kontrak panjang, tanpa risiko.</p>
+      </div>
+      <div class="pricing-grid reveal" id="pricingGrid"></div>
+      <div class="pricing-notes reveal">
+        <span data-bind="pricing_note_1"></span>
+        <span class="warn" data-bind="pricing_note_2"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="proses" class="bleed-pink">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-bind="process_eyebrow">CARA KERJA</span>
+        <h2 class="section-title">
+          <span data-bind="process_title_pre">Simpel, Terukur, </span><span class="hl" data-bind="process_title_highlight">Hasilnya Nyata</span><span data-bind="process_title_post"></span>
+        </h2>
+        <p class="section-lead" data-bind="process_subtitle">4 langkah dari nol ke brand yang dikenal pelanggan.</p>
+      </div>
+      <div class="process-grid reveal" id="processGrid"></div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO CAROUSEL -->
+  <section id="portofolio">
+    <div class="container">
+      <div class="reveal" style="max-width:760px">
+        <span class="eyebrow" data-bind="portfolio_eyebrow">PORTOFOLIO</span>
+        <h2 class="section-title">
+          <span data-bind="portfolio_title_pre">Hasil yang </span><span class="hl" data-bind="portfolio_title_highlight">Berbicara</span><span data-bind="portfolio_title_post"> Sendiri</span>
+        </h2>
+        <p class="section-lead" data-bind="portfolio_subtitle">Bukan janji-janji. Ini hasil nyata klien kami — angka, reach, dan omzet yang naik.</p>
+      </div>
+      <div class="portfolio-carousel">
+        <div class="portfolio-track" id="portfolioTrack"></div>
+        <div class="carousel-controls">
+          <button class="cnav-btn" id="pfPrev" aria-label="Sebelumnya">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <div class="carousel-dots" id="pfDots"></div>
+          <button class="cnav-btn" id="pfNext" aria-label="Berikutnya">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO KARYA — carousel landscape -->
+  <section id="karya" class="bleed-pink">
+    <div class="container">
+      <div class="reveal" style="max-width:760px">
+        <span class="eyebrow" data-bind="video_eyebrow">VIDEO KARYA</span>
+        <h2 class="section-title" data-bind="video_title">Karya video pilihan</h2>
+        <p class="section-lead" data-bind="video_subtitle">Produksi video yang pernah kami kerjakan. Geser untuk menjelajah.</p>
+      </div>
+      <div class="carousel reveal">
+        <div class="carousel-track" id="landscapeTrack"></div>
+        <div class="carousel-nav">
+          <button class="cnav-btn" id="lsPrev" aria-label="Sebelumnya">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <button class="cnav-btn" id="lsNext" aria-label="Berikutnya">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REELS -->
+  <section id="reels">
+    <div class="container">
+      <div class="reveal" style="max-width:760px">
+        <span class="eyebrow" data-bind="reels_eyebrow">KONTEN PENDEK</span>
+        <h2 class="section-title" data-bind="reels_title">Reels & konten vertikal</h2>
+        <p class="section-lead" data-bind="reels_subtitle">Konten cepat yang dirancang untuk menghentikan jempol dan membangun momentum.</p>
+      </div>
+      <div class="reels-track reveal" id="reelsTrack"></div>
+    </div>
+  </section>
+
+  <!-- GALLERY GRID 3x2 -->
+  <section id="galeri" class="bleed-pink">
+    <div class="container">
+      <div class="reveal" style="max-width:760px">
+        <span class="eyebrow" data-bind="gallery_eyebrow">GALERI</span>
+        <h2 class="section-title" data-bind="gallery_title">Visual & desain</h2>
+        <p class="section-lead" data-bind="gallery_subtitle">Cuplikan karya statis — geser antar halaman untuk melihat lebih banyak.</p>
+      </div>
+      <div class="gallery-viewport reveal">
+        <div class="gallery-rail" id="galleryRail"></div>
+      </div>
+      <div class="gallery-controls reveal">
+        <div class="gallery-dots" id="galleryDots"></div>
+        <div style="display:flex;gap:12px">
+          <button class="cnav-btn" id="gPrev" aria-label="Halaman sebelumnya">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <button class="cnav-btn" id="gNext" aria-label="Halaman berikutnya">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLES -->
+  <section id="artikel">
+    <div class="container">
+      <div class="reveal" style="max-width:760px">
+        <span class="eyebrow" data-bind="articles_eyebrow">WAWASAN</span>
+        <h2 class="section-title" data-bind="articles_title">Artikel & catatan</h2>
+        <p class="section-lead" data-bind="articles_subtitle">Pemikiran tentang strategi, konten, dan pertumbuhan brand.</p>
+      </div>
+      <div class="articles-grid" id="articlesGrid"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-bind="faq_eyebrow">FAQ</span>
+        <h2 class="section-title">
+          <span data-bind="faq_title_pre">Pertanyaan yang </span><span class="hl" data-bind="faq_title_highlight">Sering Ditanya</span><span data-bind="faq_title_post"></span>
+        </h2>
+        <p class="section-lead" data-bind="faq_subtitle" style="display:none"></p>
+      </div>
+      <div class="faq-list reveal" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner" id="ctaBanner">
+    <div class="container reveal">
+      <h2 class="cta-title">
+        <span data-bind="cta_title_pre">Slot Terbatas. </span><span class="hl" data-bind="cta_title_highlight"></span><span data-bind="cta_title_post">Pelangganmu Nggak Nunggu.</span>
+      </h2>
+      <p class="cta-sub" data-bind="cta_subtitle">Kompetitormu sudah mulai memperebutkan perhatian pelanggan yang sama. Setiap hari yang kamu tunda = omzet yang hilang.</p>
+      <a href="#" class="btn cta-btn" data-open-wa>
+        <span data-bind="cta_button_icon">🚀</span>
+        <span data-bind="cta_button_text">Klaim Free Trial 2 Minggu — Gratis</span>
+      </a>
+      <p class="cta-note" data-bind="cta_note">🔒 Tanpa risiko · Tanpa komitmen · Tanpa kartu kredit</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-col footer-about">
+          <a href="#top" class="brand">
+            <span class="brand-name"><span data-bind="brand_name">rezki</span><span class="accent" data-bind="brand_accent">xii</span></span>
+          </a>
+          <p class="footer-desc" data-bind="footer_description">Creative Strategist spesialis UMKM & coffee shop.</p>
+          <div class="footer-socials" id="footerSocials"></div>
+        </div>
+        <div class="footer-col">
+          <h4 data-bind="footer_services_title">Layanan</h4>
+          <ul class="footer-links" id="footerServices"></ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-bind="footer_contact_title">Kontak</h4>
+          <ul class="footer-contact" id="footerContact"></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> <span data-bind="site_name">rezkixii</span> Creative Strategist. All rights reserved.</span>
+        <span class="footer-made" data-bind="footer_made_with">Made with ♥ for UMKM Indonesia</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP -->
+  <button class="wa-launcher" id="waLauncher" aria-label="Buka chat WhatsApp">
+    <span class="badge">1</span>
+    <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  </button>
+
+  <div class="wa-panel" id="waPanel">
+    <div class="wa-head">
+      <div class="wa-avatar" id="waAvatar">R</div>
+      <div class="who">
+        <strong data-bind="site_name">rezkixii</strong><br>
+        <span>Online — biasanya balas cepat</span>
+      </div>
+      <button class="wa-close" id="waClose" aria-label="Tutup">×</button>
+    </div>
+    <div class="wa-body">
+      <div class="wa-bubble">
+        <span data-bind="whatsapp_greeting">Halo! 👋 Ada yang bisa saya bantu soal proyek Anda?</span>
+        <span class="time" id="waTime"></span>
+      </div>
+      <div class="wa-field">
+        <label for="waName">Nama</label>
+        <input type="text" id="waName" placeholder="Nama Anda" />
+      </div>
+      <div class="wa-field">
+        <label for="waMsg">Pesan</label>
+        <textarea id="waMsg" placeholder="Ceritakan singkat kebutuhan bisnis Anda..."></textarea>
+      </div>
+      <button class="wa-send" id="waSend">
+        <svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+        Kirim via WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">×</button>
+      <div id="lightboxContent"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

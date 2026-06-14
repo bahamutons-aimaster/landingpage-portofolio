@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Artikel — REZKIXII</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <style>
+    .art-hero { padding-top: 130px; padding-bottom: 40px; }
+    .art-cover { aspect-ratio: 21/9; border-radius: var(--radius-lg); overflow: hidden; margin-bottom: 40px; border: 1px solid var(--line); }
+    .art-cover img { width: 100%; height: 100%; object-fit: cover; }
+    .art-title { font-family: var(--display); font-weight: 800; font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.05; letter-spacing: -0.02em; margin: 16px 0; max-width: 22ch; }
+    .art-meta { color: var(--ash-dim); font-size: 0.9rem; }
+    .art-content { max-width: 70ch; color: var(--ash); font-size: 1.12rem; line-height: 1.8; padding-bottom: 100px; }
+    .art-content p { margin-bottom: 22px; }
+    .back-link { display: inline-flex; align-items: center; gap: 8px; color: var(--red); font-weight: 600; margin-bottom: 30px; }
+  </style>
+</head>
+<body>
+  <nav class="nav scrolled" id="nav">
+    <a href="/" class="brand"><span class="dot"></span>REZKIXII</a>
+    <div class="nav-links"><a href="/#artikel">← Semua artikel</a></div>
+  </nav>
+
+  <article class="art-hero">
+    <div class="container" style="max-width:900px">
+      <a href="/#artikel" class="back-link">← Kembali</a>
+      <div id="articleRoot">
+        <div class="skeleton" style="height:300px;margin-bottom:30px"></div>
+        <div class="skeleton" style="height:40px;width:70%;margin-bottom:16px"></div>
+        <div class="skeleton" style="height:200px"></div>
+      </div>
+    </div>
+  </article>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-copy" style="border:none;margin:0;padding:0">© <span id="year"></span> REZKIXII.</div>
+    </div>
+  </footer>
+
+  <script>
+    const slug = location.pathname.split('/').pop();
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function esc(s){return String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));}
+    (async () => {
+      try {
+        const res = await fetch('/api/articles/' + encodeURIComponent(slug));
+        if (!res.ok) throw new Error();
+        const a = await res.json();
+        document.title = a.title + ' — REZKIXII';
+        const date = new Date(a.created_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+        const paras = (a.content || '').split('\n').filter(Boolean).map(p => `<p>${esc(p)}</p>`).join('');
+        document.getElementById('articleRoot').innerHTML = `
+          ${a.cover_url ? `<div class="art-cover"><img src="${esc(a.cover_url)}" alt="${esc(a.title)}"></div>` : ''}
+          ${a.tag ? `<span class="article-tag">${esc(a.tag)}</span>` : ''}
+          <h1 class="art-title">${esc(a.title)}</h1>
+          <p class="art-meta">${date}</p>
+          <div class="art-content" style="margin-top:30px">${paras}</div>`;
+      } catch {
+        document.getElementById('articleRoot').innerHTML = '<h1 class="art-title">Artikel tidak ditemukan</h1><p style="color:var(--ash)">Mungkin sudah dihapus atau tautannya keliru. <a href="/#artikel" style="color:var(--red)">Lihat artikel lain →</a></p>';
+      }
+    })();
+  </script>
+</body>
+</html>

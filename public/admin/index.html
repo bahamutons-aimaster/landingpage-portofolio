@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin — rezkixii</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/admin/admin.css" />
+</head>
+<body>
+
+  <!-- LOGIN -->
+  <div class="login-screen" id="loginScreen">
+    <div class="login-card">
+      <div class="login-brand"><span class="dot"></span> rezkixii <span class="muted">/ admin</span></div>
+      <p class="muted" style="margin-bottom:24px">Masuk untuk mengelola konten situs.</p>
+      <form id="loginForm">
+        <div class="field">
+          <label>Username</label>
+          <input type="text" id="loginUser" autocomplete="username" required />
+        </div>
+        <div class="field">
+          <label>Password</label>
+          <input type="password" id="loginPass" autocomplete="current-password" required />
+        </div>
+        <button type="submit" class="btn-red full">Masuk →</button>
+        <p class="login-err" id="loginErr"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div class="dash" id="dash" hidden>
+    <aside class="sidebar">
+      <div class="sb-brand"><span class="dot"></span> rezkixii</div>
+      <nav class="sb-nav">
+        <button class="sb-link active" data-tab="settings">⚙️ Pengaturan</button>
+        <button class="sb-link" data-tab="hero">🖼️ Hero Slider</button>
+        <button class="sb-link" data-tab="marquee">📣 Marquee</button>
+        <button class="sb-link" data-tab="painpoints">😵 Pain Points</button>
+        <button class="sb-link" data-tab="services">🧩 Layanan</button>
+        <button class="sb-link" data-tab="pricing">💰 Paket Harga</button>
+        <button class="sb-link" data-tab="process">🔄 Proses Kerja</button>
+        <button class="sb-link" data-tab="portfolio">🏆 Portofolio</button>
+        <button class="sb-link" data-tab="faq">❓ FAQ</button>
+        <button class="sb-link" data-tab="landscape">🎬 Video Landscape</button>
+        <button class="sb-link" data-tab="reels">📱 Reels</button>
+        <button class="sb-link" data-tab="gallery">🖼️ Galeri</button>
+        <button class="sb-link" data-tab="articles">📝 Artikel</button>
+        <button class="sb-link" data-tab="leads">📨 Pesan Masuk</button>
+      </nav>
+      <div class="sb-foot">
+        <a href="/" target="_blank" class="muted">↗ Lihat situs</a>
+        <button id="logoutBtn" class="muted">Keluar</button>
+      </div>
+    </aside>
+
+    <main class="content">
+      <div id="tabRoot"></div>
+    </main>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="modalTitle">Edit</h3>
+        <button id="modalClose" class="icon-btn">×</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/admin/admin.js"></script>
+</body>
+</html>
